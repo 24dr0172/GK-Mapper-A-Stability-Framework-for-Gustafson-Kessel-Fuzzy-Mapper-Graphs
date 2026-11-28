@@ -1,5 +1,6 @@
 # GK-Mapper-A-Stability-Framework-for-Gustafson-Kessel-Fuzzy-Mapper-Graphs
-When the fuzzifier changes, both the membership formula and the fitted clus- ters move. We derive conditions under which a graph formed by thresholding those memberships retains its edges. GK-Mapper applies the overlap rule of Shape Fuzzy C-Means (SFCM) to memberships from regularised Gustafson– Kessel fuzzy c-means.
+
+GK-Mapper builds graphs from overlaps of thresholded Gustafson–Kessel fuzzy memberships. The paper gives conditions under which graph edges remain unchanged as the fuzzifier varies and compares graph recovery with Shape Fuzzy C-Means on synthetic data with known overlap graphs.
 
 ## Reproducibility archive for the journal revision
 
@@ -9,4 +10,4 @@ The archive contains the revised manuscript source and PDF, experiment runners, 
 
 Archive SHA-256
 
-`2443638679b1a7953a5e96e6b3389fdb0f516b4dcf31aeeb703a069916310e2c`
+`348a4b40c40ea3113d6069b37c9994a366eea8ee2c8e97948d5cb6cd8062dbf1`
