@@ -4,9 +4,7 @@ GK-Mapper builds graphs from overlaps of thresholded Gustafson–Kessel fuzzy me
 
 ## Reproducibility archive for the journal revision
 
-[Download external_release.zip](https://raw.githubusercontent.com/24dr0172/GK-Mapper-A-Stability-Framework-for-Gustafson-Kessel-Fuzzy-Mapper-Graphs/refs/heads/fss-revision-2/external_release.zip)
-
-The archive contains the revised manuscript source and PDF, experiment runners, settings, datasets or their loaders, figures, and numerical results. Extract it and run `python3 code/check_release.py` from `external_release` to verify the package. See the bundled README for the reproduction commands.
+The archive contains the revised manuscript source and PDF, experiment runners, settings, datasets or their loaders, figures, and numerical results. Extract it and run `python3 code/check_release.py` from `external_release` to verify the package. See the bundled README for the reproduction commands. It can be directly downloaded by clicking on external_release.zip.
 
 Archive SHA-256
 
