@@ -4,4 +4,4 @@ GK-Mapper builds graphs from overlaps of thresholded Gustafson–Kessel fuzzy me
 
 ## Reproducibility archive for the journal revision
 
-The archive contains the revised manuscript source and PDF, experiment runners, settings, datasets or their loaders, figures, and numerical results. Extract it and run `python3 code/check_release.py` from `external_release` to verify the package. See the bundled README for the reproduction commands. It can be directly downloaded by clicking on external_release.zip.
+The archive contains experiment runners, settings, datasets or their loaders, figures, and numerical results. Extract it and run `python3 code/check_release.py` from `external_release` to verify the package. See the bundled README for the reproduction commands. It can be directly downloaded by clicking on external_release.zip.
